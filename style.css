@@ -1,0 +1,51 @@
+body {
+  font-family: "inter", sans-serif;
+  background: lightcoral;
+  color: dark grey;
+  margin: 20;
+  padding: 20;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+}
+
+form input, form button {
+  padding: 15px;
+  margin: 10px;
+}
+
+#transaction-list {
+  list-style: none;
+  padding: 0;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+.transaction.income {
+  color: green;
+}
+
+.transaction.expense {
+  color: red;
+}
+
+.filters button {
+  margin: 5px;
+}
+
+.header h1 {
+    text-align: center;
+    color: darkblue;
+}
